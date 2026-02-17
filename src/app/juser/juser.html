@@ -1,0 +1,12 @@
+<div>
+  <h2>User registration</h2>
+  <label>
+    User name:
+    <input type="text" [formField]="juserForm.name" />
+  </label>
+  <label>
+    User email:
+    <input type="email" [formField]="juserForm.email" />
+  </label>
+  <button type="button" (click)="onSubmit()">Submit</button>
+</div>
